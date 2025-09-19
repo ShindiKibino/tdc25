@@ -1,0 +1,19 @@
+{
+  "cliente": "Empresa ABC Ltda",
+  "valor": 15000.00,
+  "data_proposta": "2025-09-19",
+  "vendedor": "João Silva",
+  "produtos": [
+    {
+      "nome": "Sistema de Gestão",
+      "quantidade": 1,
+      "valor_unitario": 12000.00
+    },
+    {
+      "nome": "Treinamento",
+      "quantidade": 20,
+      "valor_unitario": 150.00
+    }
+  ],
+  "observacoes": "Proposta válida por 30 dias. Inclui suporte técnico por 6 meses."
+}
